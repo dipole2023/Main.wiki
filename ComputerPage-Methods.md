@@ -22,7 +22,7 @@ Description: selects RAM that was specified by the ```type``` argument and adds 
 Argument options:
 type - ```2gb```, ```4gb```, and ```8gb```.
 
-## selecthdd():
+## selectHdd():
 
 Description: selects a HDD capacity that is specified by the ```size``` argument and adds its' associated price to ```totalPrice``` for accurate price validation.
 
