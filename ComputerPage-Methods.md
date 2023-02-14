@@ -47,8 +47,4 @@ Argument options:
 
 - ```num``` - Integer.
 
-## addToCart():
-
-Description: selects and clicks the "Add to cart" button.
-
 
